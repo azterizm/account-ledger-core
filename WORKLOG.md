@@ -48,3 +48,9 @@ Real, timestamped development log recorded incrementally as the ledger core was 
 
 - Authored `NUMBERS.md` (all 9 constant groups justified against halving), `AMBIGUITIES.md` (16 domain/spec ambiguities resolved), `REJECTED.md` (5 refused acceptance criteria with counter-proofs + 6 mid-build approaches abandoned), and `README.md` (usage, output guide, summary table).
 - Next: commit documentation, publish public GitHub repository via `gh`, and verify unauthenticated access and test runs.
+
+## 2026-12-29 23:39:38 PKT — GitHub Publication & Public Access Verification (`0582982`)
+
+- Published public GitHub repository `https://github.com/azterizm/account-ledger-core` via `gh repo create` with intact, unsquashed commit history (`7` commits on `main`).
+- Added repository topics (`ledger`, `fintech`, `bitemporal`, `accounting`, `python`).
+- Verified public visibility (`isPrivate: false`, `visibility: PUBLIC`) and unauthenticated `HTTP/2 200` responses for both the repository page and `raw.githubusercontent.com/.../README.md`.
